@@ -4,6 +4,8 @@ Code for the paper by Daniel Hacobian\*, Erin F. Lee\*, Utsav Sharma†, Eeshan 
 Mohammed Mahfoud, and Anusha Mujumdar (\*co-first, †co-second authors).
 Paper: https://openreview.net/forum?id=8OMSCDjxbE
 
+This repository is the camera-ready snapshot of the paper code, developed by Daniel Hacobian, Erin F. Lee, Utsav Sharma, and Eeshan Dandamudi and consolidated into a clean repository by Daniel Hacobian.
+
 This repository contains reproducible, notebook-first experiments for asking
 where physical variables become linearly readable inside visual world models.
 The current demos cover **UMaze**, **Wall**, and **PushT** and measure position,
