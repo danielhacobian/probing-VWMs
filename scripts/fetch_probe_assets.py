@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = (
-    "https://github.com/danielhacobian/probing-VLMs/releases/download/"
+    "https://github.com/erinflee/probing-VWMs/releases/download/"
     "probe-checkpoints-v1"
 )
 

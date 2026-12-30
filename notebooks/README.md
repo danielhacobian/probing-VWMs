@@ -1,7 +1,7 @@
 # Notebook demos
 
 These notebooks are the primary entry points. Run them from top to bottom in a
-fresh Colab GPU runtime. Each setup cell clones the `initial-release` branch,
+fresh Colab GPU runtime. Each setup cell clones the `main` branch,
 installs the environment-specific packages, and downloads only the assets that
 the selected demo needs.
 

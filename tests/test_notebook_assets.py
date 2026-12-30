@@ -12,7 +12,7 @@ def test_notebooks_reference_only_the_new_repository():
     for path in notebooks:
         payload = json.loads(path.read_text())
         text = json.dumps(payload)
-        assert "https://github.com/danielhacobian/probing-VLMs" in text
+        assert "https://github.com/erinflee/probing-VWMs" in text
         assert "temporal-straightening.git" not in text
         assert "temporal-straightening/releases" not in text
 

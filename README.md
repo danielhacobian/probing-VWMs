@@ -68,8 +68,8 @@ reported interval. See [Methodology](docs/methodology.md).
 ## Local use
 
 ```bash
-git clone --branch initial-release https://github.com/danielhacobian/probing-VLMs.git
-cd probing-VLMs
+git clone --branch main https://github.com/erinflee/probing-VWMs.git
+cd probing-VWMs
 python -m pip install -r requirements.txt
 ```
 
@@ -81,7 +81,7 @@ python scripts/fetch_probe_assets.py umaze
 python scripts/fetch_probe_assets.py wall
 ```
 
-These commands download only from `probing-VLMs` releases.
+These commands download only from `probing-VWMs` releases.
 
 ## Result exports
 
