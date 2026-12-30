@@ -1,4 +1,8 @@
-# Probing Physical Variables in Visual World Models
+# Probing Physical Readability Under Temporal Straightening in Visual World Models
+
+Code for the paper by Daniel Hacobian\*, Erin F. Lee\*, Utsav Sharma†, Eeshan Dandamudi†,
+Mohammed Mahfoud, and Anusha Mujumdar (\*co-first, †co-second authors).
+Paper: https://openreview.net/forum?id=8OMSCDjxbE
 
 This repository contains reproducible, notebook-first experiments for asking
 where physical variables become linearly readable inside visual world models.
@@ -16,9 +20,9 @@ model uses that variable.
 
 | Environment | Demo | Coverage |
 |---|---|---|
-| UMaze | [Open Notebook](https://github.com/danielhacobian/probing-VLMs/blob/initial-release/notebooks/umaze_layerwise_motion_probe_paper_lr.ipynb) | 2,000 unique trajectories |
-| Wall | [Open Notebook](https://github.com/danielhacobian/probing-VLMs/blob/initial-release/notebooks/wall_layerwise_motion_probe_walkthrough_standalone.ipynb) | 1,920 unique trajectories |
-| PushT | [Open Notebook](https://github.com/danielhacobian/probing-VLMs/blob/initial-release/notebooks/pusht_layerwise_motion_probe_walkthrough_standalone.ipynb) | 18,500 unique trajectories |
+| UMaze | [Open Notebook](https://github.com/erinflee/probing-VWMs/blob/main/notebooks/umaze_layerwise_motion_probe_paper_lr.ipynb) | 2,000 unique trajectories |
+| Wall | [Open Notebook](https://github.com/erinflee/probing-VWMs/blob/main/notebooks/wall_layerwise_motion_probe_walkthrough_standalone.ipynb) | 1,920 unique trajectories |
+| PushT | [Open Notebook](https://github.com/erinflee/probing-VWMs/blob/main/notebooks/pusht_layerwise_motion_probe_walkthrough_standalone.ipynb) | 18,500 unique trajectories |
 
 *Notebooks will not currently run since they have been anonymized for submission to workshops
 
