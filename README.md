@@ -22,9 +22,9 @@ model uses that variable.
 
 | Environment | Demo | Coverage |
 |---|---|---|
-| UMaze | [Open Notebook](https://github.com/erinflee/probing-VWMs/blob/main/notebooks/umaze_layerwise_motion_probe_paper_lr.ipynb) | 2,000 unique trajectories |
-| Wall | [Open Notebook](https://github.com/erinflee/probing-VWMs/blob/main/notebooks/wall_layerwise_motion_probe_walkthrough_standalone.ipynb) | 1,920 unique trajectories |
-| PushT | [Open Notebook](https://github.com/erinflee/probing-VWMs/blob/main/notebooks/pusht_layerwise_motion_probe_walkthrough_standalone.ipynb) | 18,500 unique trajectories |
+| UMaze | [Open Notebook](https://github.com/danielhacobian/probing-VWMs/blob/main/notebooks/umaze_layerwise_motion_probe_paper_lr.ipynb) | 2,000 unique trajectories |
+| Wall | [Open Notebook](https://github.com/danielhacobian/probing-VWMs/blob/main/notebooks/wall_layerwise_motion_probe_walkthrough_standalone.ipynb) | 1,920 unique trajectories |
+| PushT | [Open Notebook](https://github.com/danielhacobian/probing-VWMs/blob/main/notebooks/pusht_layerwise_motion_probe_walkthrough_standalone.ipynb) | 18,500 unique trajectories |
 
 
 The notebooks are the main demos and include explanations, activation
@@ -70,7 +70,7 @@ reported interval. See [Methodology](docs/methodology.md).
 ## Local use
 
 ```bash
-git clone --branch main https://github.com/erinflee/probing-VWMs.git
+git clone --branch main https://github.com/danielhacobian/probing-VWMs.git
 cd probing-VWMs
 python -m pip install -r requirements.txt
 ```
